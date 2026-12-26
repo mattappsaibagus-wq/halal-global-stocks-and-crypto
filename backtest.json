@@ -1,0 +1,858 @@
+{
+  "generated_at": "2026-12-26T01:30:15.727973+00:00",
+  "study": {
+    "cutoff": "2025-12-24",
+    "test_days": 365,
+    "candidates": [
+      {
+        "rule": "current",
+        "description": "Today's rule (advisor BUY)",
+        "train": {
+          "n": 3021,
+          "avg_20d": 0.702,
+          "edge_20d": -0.115,
+          "expectancy_r": -0.027,
+          "any_day_r": -0.044,
+          "excess_r": 0.017,
+          "t_stat": 0.85,
+          "win_rate": 42.7
+        },
+        "test": {
+          "n": 1517,
+          "avg_20d": NaN,
+          "edge_20d": NaN,
+          "expectancy_r": NaN,
+          "any_day_r": NaN,
+          "excess_r": NaN,
+          "t_stat": null,
+          "win_rate": 39.9
+        }
+      },
+      {
+        "rule": "trend_volume",
+        "description": "Volume spike while price is above SMA20 > SMA50",
+        "train": {
+          "n": 884,
+          "avg_20d": 2.571,
+          "edge_20d": 1.754,
+          "expectancy_r": 0.098,
+          "any_day_r": -0.044,
+          "excess_r": 0.142,
+          "t_stat": 3.67,
+          "win_rate": 48.8
+        },
+        "test": {
+          "n": 352,
+          "avg_20d": 0.556,
+          "edge_20d": NaN,
+          "expectancy_r": -0.127,
+          "any_day_r": NaN,
+          "excess_r": NaN,
+          "t_stat": NaN,
+          "win_rate": 38.6
+        }
+      },
+      {
+        "rule": "volume_up_day",
+        "description": "Volume spike on a 3-day up move, price above SMA50",
+        "train": {
+          "n": 727,
+          "avg_20d": 3.066,
+          "edge_20d": 2.249,
+          "expectancy_r": 0.093,
+          "any_day_r": -0.044,
+          "excess_r": 0.137,
+          "t_stat": 3.19,
+          "win_rate": 47.6
+        },
+        "test": {
+          "n": 362,
+          "avg_20d": 0.179,
+          "edge_20d": NaN,
+          "expectancy_r": -0.073,
+          "any_day_r": NaN,
+          "excess_r": NaN,
+          "t_stat": NaN,
+          "win_rate": 41.2
+        }
+      },
+      {
+        "rule": "momentum_continuation",
+        "description": "Price above SMA20 > SMA50 and overbought or strong 1-month gain",
+        "train": {
+          "n": 905,
+          "avg_20d": 1.438,
+          "edge_20d": 0.621,
+          "expectancy_r": -0.033,
+          "any_day_r": -0.044,
+          "excess_r": 0.012,
+          "t_stat": 0.31,
+          "win_rate": 42.8
+        },
+        "test": {
+          "n": 458,
+          "avg_20d": -0.803,
+          "edge_20d": NaN,
+          "expectancy_r": -0.11,
+          "any_day_r": NaN,
+          "excess_r": NaN,
+          "t_stat": NaN,
+          "win_rate": 40.2
+        }
+      },
+      {
+        "rule": "volume_breakout",
+        "description": "Volume spike, above SMA20 > SMA50, and strong 1-month gain",
+        "train": {
+          "n": 723,
+          "avg_20d": 2.883,
+          "edge_20d": 2.066,
+          "expectancy_r": 0.099,
+          "any_day_r": -0.044,
+          "excess_r": 0.143,
+          "t_stat": 3.35,
+          "win_rate": 48.7
+        },
+        "test": {
+          "n": 292,
+          "avg_20d": 1.156,
+          "edge_20d": NaN,
+          "expectancy_r": -0.119,
+          "any_day_r": NaN,
+          "excess_r": NaN,
+          "t_stat": NaN,
+          "win_rate": 38.0
+        }
+      }
+    ],
+    "chosen": "volume_breakout",
+    "passed": false,
+    "conclusion": "'volume_breakout' was the best on the older data but did NOT hold up on the unseen last year (292 trades, -0.12R per trade vs +nanR for buying any day, t = nan). No rule is proven; treat signals as a watchlist only."
+  },
+  "years": 3,
+  "symbols": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "TSLA",
+    "AVGO",
+    "ADBE",
+    "AMD",
+    "QCOM",
+    "JNJ",
+    "PG",
+    "LLY",
+    "ABT",
+    "NKE",
+    "LIN",
+    "TLKM.JK",
+    "ICBP.JK",
+    "UNVR.JK",
+    "INDF.JK",
+    "ASII.JK",
+    "KLBF.JK",
+    "UNTR.JK",
+    "ANTM.JK",
+    "BRIS.JK",
+    "5347.KL",
+    "5183.KL",
+    "6947.KL",
+    "5225.KL",
+    "4863.KL",
+    "5258.KL",
+    "3816.KL",
+    "5681.KL",
+    "2222.SR",
+    "1120.SR",
+    "1150.SR",
+    "2010.SR",
+    "7010.SR",
+    "1211.SR",
+    "EMAAR.AE",
+    "DIB.AE",
+    "DEWA.AE",
+    "SALIK.AE",
+    "AIRARABIA.AE",
+    "QIBK.QA",
+    "IQCD.QA",
+    "BIMAS.IS",
+    "THYAO.IS",
+    "TUPRS.IS",
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD",
+    "AVAX-USD",
+    "POL28321-USD",
+    "LINK-USD",
+    "ADA-USD",
+    "DOT-USD",
+    "NEAR-USD",
+    "ATOM-USD"
+  ],
+  "method": {
+    "entry": "next day's open",
+    "horizons_days": [
+      5,
+      10,
+      20
+    ],
+    "cost_pct_round_trip": 0.2,
+    "not_replayed": [
+      "news_scanner (no news archive)",
+      "dd_agent (no historical fundamentals)"
+    ],
+    "note": "Signals on consecutive days overlap, so N counts signal-days, not independent trades. Uses today's watchlist and prices adjusted for splits and dividends; companies that were delisted are missing (survivorship bias)."
+  },
+  "groups": {
+    "All markets": {
+      "baseline": {
+        "n": 42576,
+        "avg_5d": NaN,
+        "avg_10d": NaN,
+        "avg_20d": NaN
+      },
+      "BUY": {
+        "n": 11754,
+        "avg_5d": NaN,
+        "avg_10d": NaN,
+        "avg_20d": NaN,
+        "edge_20d": NaN,
+        "win_rate_20d": 48.0,
+        "trades": 11754,
+        "expectancy_r": NaN,
+        "stop_hit_pct": 49.0,
+        "target_hit_pct": 29.2,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 7092,
+        "avg_5d": 0.005,
+        "avg_10d": 0.129,
+        "avg_20d": 0.188,
+        "edge_20d": NaN,
+        "enough_data": true
+      },
+      "verdict": "BUY signals are roughly no better than an average day (+nan% over 20 days, +nanR per trade)."
+    },
+    "Crypto": {
+      "baseline": {
+        "n": 10150,
+        "avg_5d": -0.257,
+        "avg_10d": -0.592,
+        "avg_20d": -1.272
+      },
+      "BUY": {
+        "n": 3061,
+        "avg_5d": -0.019,
+        "avg_10d": -0.528,
+        "avg_20d": -0.401,
+        "edge_20d": 0.871,
+        "win_rate_20d": 38.7,
+        "trades": 3061,
+        "expectancy_r": -0.146,
+        "stop_hit_pct": 53.8,
+        "target_hit_pct": 27.4,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 1838,
+        "avg_5d": -0.794,
+        "avg_10d": -1.184,
+        "avg_20d": -2.083,
+        "edge_20d": -0.811,
+        "enough_data": true
+      },
+      "verdict": "BUY trades lost money with the stop and target (-0.15R per trade; +0.87% vs an average day over 20 days). Don't trade them as-is."
+    },
+    "Indonesia": {
+      "baseline": {
+        "n": 5688,
+        "avg_5d": -0.126,
+        "avg_10d": -0.056,
+        "avg_20d": 0.132
+      },
+      "BUY": {
+        "n": 1627,
+        "avg_5d": -0.303,
+        "avg_10d": -0.052,
+        "avg_20d": 0.339,
+        "edge_20d": 0.207,
+        "win_rate_20d": 48.6,
+        "trades": 1627,
+        "expectancy_r": -0.095,
+        "stop_hit_pct": 48.9,
+        "target_hit_pct": 24.6,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 930,
+        "avg_5d": 0.226,
+        "avg_10d": 0.413,
+        "avg_20d": 0.394,
+        "edge_20d": 0.262,
+        "enough_data": true
+      },
+      "verdict": "BUY trades lost money with the stop and target (-0.10R per trade; +0.21% vs an average day over 20 days). Don't trade them as-is."
+    },
+    "Malaysia": {
+      "baseline": {
+        "n": 5248,
+        "avg_5d": -0.025,
+        "avg_10d": -0.011,
+        "avg_20d": 0.057
+      },
+      "BUY": {
+        "n": 1097,
+        "avg_5d": -0.274,
+        "avg_10d": -0.15,
+        "avg_20d": 0.248,
+        "edge_20d": 0.191,
+        "win_rate_20d": 46.9,
+        "trades": 1097,
+        "expectancy_r": -0.134,
+        "stop_hit_pct": 47.4,
+        "target_hit_pct": 22.5,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 725,
+        "avg_5d": 0.066,
+        "avg_10d": 0.05,
+        "avg_20d": 0.171,
+        "edge_20d": 0.114,
+        "enough_data": true
+      },
+      "verdict": "BUY trades lost money with the stop and target (-0.13R per trade; +0.19% vs an average day over 20 days). Don't trade them as-is."
+    },
+    "Qatar": {
+      "baseline": {
+        "n": 1324,
+        "avg_5d": 0.108,
+        "avg_10d": 0.272,
+        "avg_20d": 0.529
+      },
+      "BUY": {
+        "n": 280,
+        "avg_5d": 0.337,
+        "avg_10d": 0.335,
+        "avg_20d": 0.06,
+        "edge_20d": -0.469,
+        "win_rate_20d": 50.0,
+        "trades": 280,
+        "expectancy_r": -0.051,
+        "stop_hit_pct": 50.4,
+        "target_hit_pct": 30.0,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 192,
+        "avg_5d": 0.107,
+        "avg_10d": 0.49,
+        "avg_20d": 0.304,
+        "edge_20d": -0.225,
+        "enough_data": true
+      },
+      "verdict": "BUY trades lost money with the stop and target (-0.05R per trade; -0.47% vs an average day over 20 days). Don't trade them as-is."
+    },
+    "Saudi Arabia": {
+      "baseline": {
+        "n": 4018,
+        "avg_5d": -0.023,
+        "avg_10d": 0.001,
+        "avg_20d": 0.073
+      },
+      "BUY": {
+        "n": 803,
+        "avg_5d": 0.035,
+        "avg_10d": 0.292,
+        "avg_20d": -0.174,
+        "edge_20d": -0.247,
+        "win_rate_20d": 46.1,
+        "trades": 803,
+        "expectancy_r": -0.149,
+        "stop_hit_pct": 49.3,
+        "target_hit_pct": 24.9,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 485,
+        "avg_5d": 0.145,
+        "avg_10d": -0.189,
+        "avg_20d": -0.12,
+        "edge_20d": -0.193,
+        "enough_data": true
+      },
+      "verdict": "BUY trades lost money with the stop and target (-0.15R per trade; -0.25% vs an average day over 20 days). Don't trade them as-is."
+    },
+    "Turkey": {
+      "baseline": {
+        "n": 2017,
+        "avg_5d": NaN,
+        "avg_10d": NaN,
+        "avg_20d": NaN
+      },
+      "BUY": {
+        "n": 649,
+        "avg_5d": NaN,
+        "avg_10d": NaN,
+        "avg_20d": NaN,
+        "edge_20d": NaN,
+        "win_rate_20d": 53.9,
+        "trades": 649,
+        "expectancy_r": NaN,
+        "stop_hit_pct": 44.7,
+        "target_hit_pct": 34.1,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 345,
+        "avg_5d": -0.033,
+        "avg_10d": 0.601,
+        "avg_20d": 1.644,
+        "edge_20d": NaN,
+        "enough_data": true
+      },
+      "verdict": "BUY signals are roughly no better than an average day (+nan% over 20 days, +nanR per trade)."
+    },
+    "UAE": {
+      "baseline": {
+        "n": 2690,
+        "avg_5d": 0.592,
+        "avg_10d": 1.32,
+        "avg_20d": 2.741
+      },
+      "BUY": {
+        "n": 864,
+        "avg_5d": 0.83,
+        "avg_10d": 1.35,
+        "avg_20d": 2.5,
+        "edge_20d": -0.241,
+        "win_rate_20d": 64.7,
+        "trades": 864,
+        "expectancy_r": 0.3,
+        "stop_hit_pct": 37.7,
+        "target_hit_pct": 43.3,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 511,
+        "avg_5d": 0.55,
+        "avg_10d": 1.31,
+        "avg_20d": 2.295,
+        "edge_20d": -0.446,
+        "enough_data": true
+      },
+      "verdict": "BUY signals are roughly no better than an average day (-0.24% over 20 days, +0.30R per trade)."
+    },
+    "United States": {
+      "baseline": {
+        "n": 11441,
+        "avg_5d": 0.294,
+        "avg_10d": 0.623,
+        "avg_20d": 1.373
+      },
+      "BUY": {
+        "n": 3373,
+        "avg_5d": 0.115,
+        "avg_10d": 0.467,
+        "avg_20d": 1.195,
+        "edge_20d": -0.178,
+        "win_rate_20d": 51.4,
+        "trades": 3373,
+        "expectancy_r": 0.001,
+        "stop_hit_pct": 48.9,
+        "target_hit_pct": 31.7,
+        "enough_data": true
+      },
+      "SELL": {
+        "n": 0,
+        "avg_5d": null,
+        "avg_10d": null,
+        "avg_20d": null,
+        "correct_20d": null,
+        "enough_data": false
+      },
+      "WATCH": {
+        "n": 2066,
+        "avg_5d": 0.417,
+        "avg_10d": 0.861,
+        "avg_20d": 1.419,
+        "edge_20d": 0.046,
+        "enough_data": true
+      },
+      "verdict": "BUY signals are roughly no better than an average day (-0.18% over 20 days, +0.00R per trade)."
+    }
+  },
+  "signals": [
+    {
+      "signal": "above_sma",
+      "n": 12745,
+      "avg_20d": NaN,
+      "edge_20d": NaN,
+      "up_pct_20d": 50.0
+    },
+    {
+      "signal": "below_sma",
+      "n": 13250,
+      "avg_20d": NaN,
+      "edge_20d": NaN,
+      "up_pct_20d": 50.1
+    },
+    {
+      "signal": "early_down",
+      "n": 10795,
+      "avg_20d": NaN,
+      "edge_20d": NaN,
+      "up_pct_20d": 49.0
+    },
+    {
+      "signal": "early_movement",
+      "n": 21387,
+      "avg_20d": NaN,
+      "edge_20d": NaN,
+      "up_pct_20d": 48.1
+    },
+    {
+      "signal": "early_up",
+      "n": 10592,
+      "avg_20d": NaN,
+      "edge_20d": NaN,
+      "up_pct_20d": 47.3
+    },
+    {
+      "signal": "macd_bearish",
+      "n": 1700,
+      "avg_20d": 0.799,
+      "edge_20d": NaN,
+      "up_pct_20d": 51.7
+    },
+    {
+      "signal": "macd_bullish",
+      "n": 1698,
+      "avg_20d": 0.693,
+      "edge_20d": NaN,
+      "up_pct_20d": 48.8
+    },
+    {
+      "signal": "rsi_overbought",
+      "n": 5505,
+      "avg_20d": 0.956,
+      "edge_20d": NaN,
+      "up_pct_20d": 50.2
+    },
+    {
+      "signal": "rsi_oversold",
+      "n": 5129,
+      "avg_20d": 0.362,
+      "edge_20d": NaN,
+      "up_pct_20d": 49.2
+    },
+    {
+      "signal": "strong_momentum",
+      "n": 14628,
+      "avg_20d": NaN,
+      "edge_20d": NaN,
+      "up_pct_20d": 48.4
+    },
+    {
+      "signal": "uptrend",
+      "n": 21003,
+      "avg_20d": NaN,
+      "edge_20d": NaN,
+      "up_pct_20d": 49.2
+    },
+    {
+      "signal": "volume_spike",
+      "n": 5561,
+      "avg_20d": 1.956,
+      "edge_20d": NaN,
+      "up_pct_20d": 51.3
+    }
+  ],
+  "rotation": {
+    "generated_at": "2026-12-26T01:30:18.694736+00:00",
+    "universe": [
+      "1120.SR",
+      "1150.SR",
+      "1211.SR",
+      "2010.SR",
+      "2222.SR",
+      "4863.KL",
+      "5183.KL",
+      "5225.KL",
+      "5258.KL",
+      "7010.SR",
+      "AAPL",
+      "ABT",
+      "ADBE",
+      "AIRARABIA.AE",
+      "AMD",
+      "AMZN",
+      "ANTM.JK",
+      "AVGO",
+      "BIMAS.IS",
+      "BRIS.JK",
+      "DIB.AE",
+      "GOOGL",
+      "IQCD.QA",
+      "JNJ",
+      "KLBF.JK",
+      "LIN",
+      "LLY",
+      "META",
+      "MSFT",
+      "NKE",
+      "NVDA",
+      "PG",
+      "QCOM",
+      "QIBK.QA",
+      "SALIK.AE",
+      "TLKM.JK",
+      "TSLA",
+      "UNTR.JK",
+      "UNVR.JK"
+    ],
+    "currency": "USD (local prices converted at each month-end exchange rate)",
+    "top_n": 10,
+    "cost_pct_round_trip": 0.2,
+    "test_months": 12,
+    "candidates": [
+      {
+        "rule": "mom6",
+        "description": "Top 10 by 6-month return (skip last month)",
+        "train": {
+          "months": 40,
+          "total_pct": 84.36,
+          "bench_total_pct": 67.88,
+          "sharpe": 1.17,
+          "bench_sharpe": 1.38,
+          "max_dd_pct": -10.14,
+          "bench_max_dd_pct": -8.77,
+          "excess_month_pct": 0.296,
+          "t_stat": 0.53,
+          "beat_bench_pct": 47.5,
+          "invested_pct": 100.0
+        },
+        "test": {
+          "months": 12,
+          "total_pct": -5.43,
+          "bench_total_pct": 5.09,
+          "sharpe": -0.24,
+          "bench_sharpe": 0.49,
+          "max_dd_pct": -8.67,
+          "bench_max_dd_pct": -5.16,
+          "excess_month_pct": -0.811,
+          "t_stat": -0.6,
+          "beat_bench_pct": 41.7,
+          "invested_pct": 100.0
+        }
+      },
+      {
+        "rule": "mom12",
+        "description": "Top 10 by 12-month return (skip last month)",
+        "train": {
+          "months": 34,
+          "total_pct": 103.73,
+          "bench_total_pct": 71.82,
+          "sharpe": 1.54,
+          "bench_sharpe": 1.87,
+          "max_dd_pct": -16.9,
+          "bench_max_dd_pct": -6.81,
+          "excess_month_pct": 0.586,
+          "t_stat": 1.05,
+          "beat_bench_pct": 55.9,
+          "invested_pct": 100.0
+        },
+        "test": {
+          "months": 12,
+          "total_pct": 4.37,
+          "bench_total_pct": 5.09,
+          "sharpe": 0.3,
+          "bench_sharpe": 0.49,
+          "max_dd_pct": -10.57,
+          "bench_max_dd_pct": -5.16,
+          "excess_month_pct": 0.066,
+          "t_stat": 0.05,
+          "beat_bench_pct": 50.0,
+          "invested_pct": 100.0
+        }
+      },
+      {
+        "rule": "mom6_regime",
+        "description": "mom6, but hold cash when fewer than half the stocks are above their 10-month average",
+        "train": {
+          "months": 40,
+          "total_pct": 53.18,
+          "bench_total_pct": 67.88,
+          "sharpe": 0.93,
+          "bench_sharpe": 1.38,
+          "max_dd_pct": -10.23,
+          "bench_max_dd_pct": -8.77,
+          "excess_month_pct": -0.2,
+          "t_stat": -0.31,
+          "beat_bench_pct": 45.0,
+          "invested_pct": 77.5
+        },
+        "test": {
+          "months": 12,
+          "total_pct": -0.7,
+          "bench_total_pct": 5.09,
+          "sharpe": 0.04,
+          "bench_sharpe": 0.49,
+          "max_dd_pct": -8.67,
+          "bench_max_dd_pct": -5.16,
+          "excess_month_pct": -0.41,
+          "t_stat": -0.31,
+          "beat_bench_pct": 41.7,
+          "invested_pct": 66.7
+        }
+      },
+      {
+        "rule": "mom12_regime",
+        "description": "mom12, but hold cash when fewer than half the stocks are above their 10-month average",
+        "train": {
+          "months": 34,
+          "total_pct": 52.65,
+          "bench_total_pct": 71.82,
+          "sharpe": 1.04,
+          "bench_sharpe": 1.87,
+          "max_dd_pct": -16.98,
+          "bench_max_dd_pct": -6.81,
+          "excess_month_pct": -0.302,
+          "t_stat": -0.46,
+          "beat_bench_pct": 47.1,
+          "invested_pct": 82.4
+        },
+        "test": {
+          "months": 12,
+          "total_pct": 8.8,
+          "bench_total_pct": 5.09,
+          "sharpe": 0.51,
+          "bench_sharpe": 0.49,
+          "max_dd_pct": -10.57,
+          "bench_max_dd_pct": -5.16,
+          "excess_month_pct": 0.395,
+          "t_stat": 0.32,
+          "beat_bench_pct": 58.3,
+          "invested_pct": 66.7
+        }
+      }
+    ],
+    "chosen": "mom12",
+    "passed": false,
+    "conclusion": "'mom12' was the best on the older months but did NOT pass on the unseen last 12 months: 4.37% vs 5.09% for holding all halal stocks. An equal-weight halal basket (or a halal ETF) was the safer choice.",
+    "current": {
+      "as_of_month": "2026-11",
+      "risk_on": true,
+      "picks": [
+        {
+          "symbol": "AMD",
+          "score_pct": 132.1
+        },
+        {
+          "symbol": "5183.KL",
+          "score_pct": 63.5
+        },
+        {
+          "symbol": "JNJ",
+          "score_pct": 34.2
+        },
+        {
+          "symbol": "LLY",
+          "score_pct": 32.4
+        },
+        {
+          "symbol": "LIN",
+          "score_pct": 27.0
+        },
+        {
+          "symbol": "AIRARABIA.AE",
+          "score_pct": 24.6
+        },
+        {
+          "symbol": "AAPL",
+          "score_pct": 23.9
+        },
+        {
+          "symbol": "NVDA",
+          "score_pct": 15.9
+        },
+        {
+          "symbol": "4863.KL",
+          "score_pct": 13.5
+        },
+        {
+          "symbol": "2222.SR",
+          "score_pct": 13.0
+        }
+      ]
+    }
+  }
+}
